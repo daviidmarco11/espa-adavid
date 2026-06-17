@@ -1,0 +1,3107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESPAÑA S.A. Compañía Nacional de Seguros | Portal Comercial de Vida y Ahorro</title>
+    <meta name="description" content="Descubre la oferta completa y didáctica de seguros de vida, ahorro, jubilación y soluciones de previsión social de ESPAÑA S.A. Especialistas desde 1928.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- DISEÑO Y ESTILOS (CSS) -->
+    <style>
+        /* SISTEMA DE DISEÑO DE ESPAÑA S.A. */
+        :root {
+            --primary-color: #0A1D37;      /* Azul Marino Corporativo (Tradición y Solvencia) */
+            --secondary-color: #0D9488;    /* Verde Jade/Esmeralda (Seguridad y Crecimiento) */
+            --secondary-hover: #0F766E;
+            --accent-color: #C5A880;       /* Dorado Suave / Champagne (Calidad Premium) */
+            --accent-hover: #B0926A;
+            --text-color: #1E293B;         /* Gris Carbón para alta legibilidad */
+            --text-muted: #64748B;
+            --bg-white: #FFFFFF;
+            --bg-light: #F8FAFC;           /* Fondo gris muy claro para alternar */
+            --bg-dark: #0A1D37;
+            --bg-dark-secondary: #0F294A;
+            --border-color: #E2E8F0;
+            
+            /* Tipografía */
+            --font-headings: 'Outfit', sans-serif;
+            --font-body: 'Inter', sans-serif;
+
+            /* Sombras y bordes */
+            --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+            --shadow-lg: 0 10px 25px rgba(0,0,0,0.12);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+            
+            /* Transiciones */
+            --transition-fast: 0.2s ease;
+            --transition-normal: 0.3s ease;
+        }
+
+        /* RESET GENERAL */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-color);
+            background-color: var(--bg-white);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ENLACES Y TIPOGRAFÍA */
+        a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            transition: color var(--transition-fast);
+        }
+
+        a:hover {
+            color: var(--secondary-hover);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-headings);
+            font-weight: 700;
+            line-height: 1.25;
+            color: var(--primary-color);
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            list-style-type: none;
+        }
+
+        /* CONTENEDORES Y ESTRUCTURA */
+        .section {
+            padding: 6rem 1.5rem;
+        }
+
+        .section-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header-centered {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 4rem auto;
+        }
+
+        .section-pretitle {
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            color: var(--secondary-color);
+            margin-bottom: 0.75rem;
+            display: inline-block;
+        }
+
+        .section-desc {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            margin-top: 1rem;
+        }
+
+        /* BOTONES */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.875rem 2rem;
+            font-family: var(--font-headings);
+            font-weight: 600;
+            font-size: 1rem;
+            border-radius: var(--radius-sm);
+            transition: all var(--transition-fast);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--secondary-color);
+            color: var(--bg-white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--secondary-hover);
+            color: var(--bg-white);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(13, 148, 136, 0.3);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--bg-white);
+            border: 2px solid var(--bg-white);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--bg-white);
+            color: var(--primary-color);
+            transform: translateY(-2px);
+        }
+
+        .btn-block {
+            display: flex;
+            width: 100%;
+        }
+
+        .btn-sm {
+            padding: 0.5rem 1.25rem;
+            font-size: 0.875rem;
+        }
+
+        /* CABECERA CORPORATIVA STICKY */
+        .main-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(10, 29, 55, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: var(--shadow-sm);
+            transition: background-color var(--transition-normal);
+        }
+
+        .header-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 1rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo-area {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.25rem 0.5rem;
+        }
+
+        .logo-prefix {
+            font-family: var(--font-headings);
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: var(--bg-white);
+            letter-spacing: 0.05em;
+        }
+
+        .logo-suffix {
+            font-family: var(--font-headings);
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: var(--accent-color);
+        }
+
+        .logo-tagline {
+            font-size: 0.7rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            width: 100%;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .nav-link {
+            color: rgba(255, 255, 255, 0.8);
+            font-weight: 500;
+            font-size: 0.925rem;
+            transition: color var(--transition-fast);
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--accent-color);
+        }
+
+        .nav-btn {
+            background-color: var(--secondary-color);
+            color: var(--bg-white);
+            padding: 0.5rem 1.25rem;
+            border-radius: var(--radius-sm);
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background-color var(--transition-fast);
+        }
+
+        .nav-btn:hover {
+            background-color: var(--secondary-hover);
+            color: var(--bg-white);
+        }
+
+        .mobile-nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--bg-white);
+            cursor: pointer;
+        }
+
+        /* 1. HERO / PORTADA */
+        .hero-section {
+            position: relative;
+            padding-top: 10rem;
+            padding-bottom: 6rem;
+            background-color: var(--primary-color);
+            color: var(--bg-white);
+            overflow: hidden;
+        }
+
+        .hero-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: radial-gradient(circle at 80% 20%, rgba(13, 148, 136, 0.15) 0%, transparent 60%);
+            z-index: 1;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin-bottom: 4rem;
+        }
+
+        .badge-history {
+            background-color: rgba(197, 168, 128, 0.15);
+            border: 1px solid var(--accent-color);
+            color: var(--accent-color);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-section h1 {
+            font-size: 3.5rem;
+            color: var(--bg-white);
+            margin-bottom: 1.5rem;
+            line-height: 1.15;
+            font-weight: 800;
+        }
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 2.5rem;
+            line-height: 1.5;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .hero-trust-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+        }
+
+        .trust-card {
+            background-color: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: var(--radius-md);
+            padding: 2rem 1.5rem;
+            transition: all var(--transition-normal);
+        }
+
+        .trust-card:hover {
+            background-color: rgba(255, 255, 255, 0.06);
+            border-color: var(--accent-color);
+            transform: translateY(-5px);
+        }
+
+        .trust-icon-box {
+            color: var(--accent-color);
+            margin-bottom: 1.25rem;
+        }
+
+        .trust-card h3 {
+            color: var(--bg-white);
+            font-size: 1.15rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .trust-card p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            margin-bottom: 0;
+            line-height: 1.5;
+        }
+
+        /* 2. QUIÉNES SOMOS */
+        .section-about {
+            background-color: var(--bg-light);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text-area h2 {
+            font-size: 2.25rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text-area p {
+            font-size: 1.05rem;
+            color: var(--text-color);
+            margin-bottom: 1.25rem;
+        }
+
+        .about-stats-area {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+
+        .stat-card {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 2rem 1.5rem;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: transform var(--transition-fast);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .stat-number {
+            display: block;
+            font-family: var(--font-headings);
+            font-weight: 800;
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            line-height: 1.3;
+        }
+
+        /* 3. CÓMO ENTENDER LOS PRODUCTOS */
+        .section-didactic {
+            background-color: var(--bg-white);
+        }
+
+        .didactic-pillars {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .pillar-box {
+            background-color: var(--bg-light);
+            border-top: 4px solid var(--secondary-color);
+            border-radius: var(--radius-md);
+            padding: 3rem 2rem;
+            transition: box-shadow var(--transition-fast);
+        }
+
+        .pillar-box:hover {
+            box-shadow: var(--shadow-md);
+        }
+
+        .pillar-box:nth-child(2) {
+            border-top-color: var(--accent-color);
+        }
+
+        .pillar-icon {
+            color: var(--secondary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .pillar-box:nth-child(2) .pillar-icon {
+            color: var(--accent-color);
+        }
+
+        .pillar-box h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .pillar-box p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            margin-bottom: 0;
+        }
+
+        .didactic-categories-title {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .didactic-categories-title h3 {
+            font-size: 1.5rem;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 0.75rem;
+        }
+
+        .didactic-categories-title h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 25%;
+            width: 50%;
+            height: 3px;
+            background-color: var(--accent-color);
+            border-radius: 2px;
+        }
+
+        .didactic-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 1.25rem;
+        }
+
+        .category-card {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            transition: all var(--transition-fast);
+        }
+
+        .category-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--accent-color);
+        }
+
+        .cat-header {
+            margin-bottom: 1rem;
+        }
+
+        .cat-badge {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            display: inline-block;
+            margin-bottom: 0.5rem;
+        }
+
+        .badge-red { background-color: rgba(239, 68, 68, 0.1); color: #EF4444; }
+        .badge-green { background-color: rgba(16, 185, 129, 0.1); color: #10B981; }
+        .badge-blue { background-color: rgba(59, 130, 246, 0.1); color: #3B82F6; }
+        .badge-gold { background-color: rgba(197, 168, 128, 0.15); color: #9A7B56; }
+        .badge-purple { background-color: rgba(139, 92, 246, 0.1); color: #8B5CF6; }
+
+        .category-card h4 {
+            font-size: 1rem;
+            color: var(--primary-color);
+        }
+
+        .category-card p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 0;
+            line-height: 1.4;
+        }
+
+        /* 4. PRODUCTOS PARA PARTICULARES */
+        .section-products {
+            background-color: var(--bg-light);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .product-card {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem 2rem;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            transition: all var(--transition-normal);
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--accent-color);
+        }
+
+        .prod-badge-container {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .prod-type-badge {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 0.25rem 0.75rem;
+            border-radius: 50px;
+        }
+
+        .prod-title {
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .prod-intro {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            min-height: 2.8rem;
+        }
+
+        .prod-detail-group {
+            border-top: 1px solid var(--border-color);
+            padding: 1.25rem 0;
+        }
+
+        .prod-detail-group:last-of-type {
+            padding-bottom: 0;
+        }
+
+        .detail-label {
+            font-family: var(--font-headings);
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+            letter-spacing: 0.05em;
+        }
+
+        .detail-val {
+            font-size: 0.9rem;
+            color: var(--text-color);
+            line-height: 1.5;
+        }
+
+        .detail-list {
+            font-size: 0.9rem;
+            color: var(--text-color);
+        }
+
+        .detail-list li {
+            position: relative;
+            padding-left: 1.25rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .detail-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+
+        .prod-footer {
+            margin-top: auto;
+            padding-top: 2rem;
+        }
+
+        .recommendation-badge {
+            background-color: var(--bg-light);
+            border-left: 3px solid var(--accent-color);
+            padding: 0.5rem 0.75rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            display: block;
+        }
+
+        /* Bloque Visual de Mensajes Clave */
+        .visual-highlight-box {
+            background-color: var(--primary-color);
+            color: var(--bg-white);
+            border-radius: var(--radius-lg);
+            padding: 3rem;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2.5rem;
+            box-shadow: var(--shadow-md);
+        }
+
+        .visual-highlight-box h4 {
+            color: var(--accent-color);
+            margin-bottom: 0.75rem;
+            font-size: 1.25rem;
+        }
+
+        .visual-highlight-box p {
+            color: rgba(255, 255, 255, 0.75);
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 0;
+        }
+
+        .highlight-item {
+            display: flex;
+            gap: 1.25rem;
+        }
+
+        .highlight-icon {
+            color: var(--accent-color);
+            flex-shrink: 0;
+        }
+
+        /* 5. PRODUCTOS PARA EMPRESAS Y AUTÓNOMOS (B2B) */
+        .section-b2b {
+            background-color: var(--bg-white);
+        }
+
+        .b2b-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-bottom: 5rem;
+        }
+
+        .b2b-card {
+            background-color: var(--bg-light);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem 2rem;
+            transition: all var(--transition-normal);
+        }
+
+        .b2b-card:hover {
+            background-color: var(--bg-white);
+            border-color: var(--secondary-color);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .b2b-card-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .b2b-icon {
+            color: var(--secondary-color);
+            background-color: rgba(13, 148, 136, 0.08);
+            padding: 0.75rem;
+            border-radius: var(--radius-sm);
+            display: flex;
+        }
+
+        .b2b-card:nth-child(even) .b2b-icon {
+            color: var(--accent-color);
+            background-color: rgba(197, 168, 128, 0.1);
+        }
+
+        .b2b-card h3 {
+            font-size: 1.25rem;
+        }
+
+        .b2b-intro {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            min-height: 3rem;
+        }
+
+        .b2b-details {
+            border-top: 1px solid var(--border-color);
+            padding-top: 1.25rem;
+            font-size: 0.875rem;
+        }
+
+        .b2b-details p {
+            margin-bottom: 1rem;
+        }
+
+        .b2b-details p strong {
+            color: var(--primary-color);
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        /* Bloque de Beneficios Corporativos */
+        .b2b-benefits-block {
+            background-color: var(--bg-light);
+            border-radius: var(--radius-lg);
+            padding: 3rem;
+            border: 1px solid var(--border-color);
+        }
+
+        .b2b-benefits-block h3 {
+            text-align: center;
+            margin-bottom: 3rem;
+            font-size: 1.75rem;
+        }
+
+        .b2b-benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+        }
+
+        .benefit-box h5 {
+            font-size: 1.1rem;
+            margin-bottom: 0.75rem;
+            color: var(--primary-color);
+        }
+
+        .benefit-box p {
+            color: var(--text-muted);
+            font-size: 0.875rem;
+            line-height: 1.5;
+            margin-bottom: 0;
+        }
+
+        /* 6. FISCALIDAD EXPLICADA FÁCIL */
+        .section-tax {
+            background-color: var(--bg-light);
+        }
+
+        .tax-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            margin-bottom: 4rem;
+        }
+
+        .tax-block h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .tax-block > p {
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+        }
+
+        .tax-comparison {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+
+        .tax-basket {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .basket-general {
+            border-left: 6px solid var(--secondary-color);
+        }
+
+        .basket-savings {
+            border-left: 6px solid var(--accent-color);
+        }
+
+        .tax-basket h4 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .tax-basket p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .tax-basket ul {
+            margin-bottom: 1.5rem;
+        }
+
+        .tax-basket ul li {
+            position: relative;
+            padding-left: 1.25rem;
+            margin-bottom: 0.6rem;
+            font-size: 0.9rem;
+        }
+
+        .tax-basket ul li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+
+        .basket-savings ul li::before {
+            color: var(--accent-color);
+        }
+
+        .tax-note {
+            background-color: var(--bg-light);
+            padding: 0.85rem 1rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.85rem;
+            color: var(--text-color);
+        }
+
+        /* Tramos de ahorro */
+        .tax-table-container {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .tax-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .tax-table th,
+        .tax-table td {
+            padding: 1.25rem 1.5rem;
+            text-align: left;
+        }
+
+        .tax-table th {
+            background-color: var(--bg-light);
+            font-family: var(--font-headings);
+            font-weight: 700;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .tax-table td {
+            border-bottom: 1px solid var(--border-color);
+            font-size: 0.95rem;
+        }
+
+        .tax-percent {
+            font-family: var(--font-headings);
+            font-weight: 800;
+            font-size: 1.25rem;
+            color: var(--secondary-color);
+        }
+
+        .progress-bar {
+            background-color: #E2E8F0;
+            height: 8px;
+            border-radius: 4px;
+            width: 150px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            background-color: var(--secondary-color);
+            height: 100%;
+        }
+
+        .tax-table tr:nth-child(4) .tax-percent,
+        .tax-table tr:nth-child(5) .tax-percent {
+            color: var(--accent-color);
+        }
+
+        .tax-table tr:nth-child(4) .progress-fill,
+        .tax-table tr:nth-child(5) .progress-fill {
+            background-color: var(--accent-color);
+        }
+
+        /* Tabla fiscal por producto */
+        .tax-table-wrapper {
+            margin-bottom: 4rem;
+        }
+
+        .tax-table-wrapper h3 {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        /* Rentas Aseguradas: Detalle Visual */
+        .rentas-detail-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .rentas-card {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .rentas-card-header h4 {
+            font-size: 1.35rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .rentas-card-header p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .rentas-table-container {
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+            margin-bottom: 1.5rem;
+        }
+
+        .rentas-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .rentas-table th,
+        .rentas-table td {
+            padding: 0.75rem 1rem;
+            text-align: left;
+            font-size: 0.85rem;
+        }
+
+        .rentas-table th {
+            background-color: var(--bg-light);
+            font-weight: 700;
+            color: var(--primary-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .rentas-table td {
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .exempt-highlight {
+            font-weight: 700;
+            color: var(--secondary-color);
+            font-size: 0.95rem;
+        }
+
+        .rentas-note {
+            background-color: rgba(13, 148, 136, 0.04);
+            border-left: 4px solid var(--secondary-color);
+            padding: 0.85rem 1rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.85rem;
+            color: var(--text-color);
+        }
+
+        /* Alertas/Banners */
+        .alert-banner {
+            display: flex;
+            gap: 1.5rem;
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            margin-top: 2rem;
+            align-items: flex-start;
+        }
+
+        .warning-banner {
+            background-color: #FFFBEB;
+            border: 1px solid #FDE68A;
+        }
+
+        .banner-icon {
+            color: #D97706;
+            flex-shrink: 0;
+        }
+
+        .banner-text {
+            font-size: 0.9rem;
+            color: #92400E;
+            line-height: 1.6;
+        }
+
+        /* 7. COMPARADOR VISUAL */
+        .section-comparator {
+            background-color: var(--bg-white);
+        }
+
+        .filter-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .filter-label {
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .filter-buttons {
+            display: flex;
+            gap: 0.75rem;
+            background-color: var(--bg-light);
+            padding: 0.4rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-color);
+        }
+
+        .filter-btn {
+            border: none;
+            background: none;
+            font-family: var(--font-headings);
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 0.5rem 1.25rem;
+            border-radius: var(--radius-sm);
+            color: var(--text-muted);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background-color: var(--bg-white);
+            color: var(--primary-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        /* Tablas comparativas generales */
+        .responsive-table {
+            width: 100%;
+            overflow-x: auto;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 900px;
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            padding: 1.25rem 1.5rem;
+            text-align: left;
+        }
+
+        .comparison-table th {
+            background-color: var(--bg-light);
+            font-family: var(--font-headings);
+            font-weight: 700;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .comparison-table td {
+            border-bottom: 1px solid var(--border-color);
+            font-size: 0.925rem;
+        }
+
+        .comparison-table tr:hover td {
+            background-color: rgba(13, 148, 136, 0.02);
+        }
+
+        .comp-prod-name {
+            font-size: 1rem;
+            color: var(--primary-color);
+        }
+
+        /* Indicadores de Tabla Comparativa */
+        .check-yes {
+            color: #10B981;
+            font-weight: 600;
+        }
+
+        .check-no {
+            color: #94A3B8;
+        }
+
+        /* 8. CASOS PRÁCTICOS */
+        .section-cases {
+            background-color: var(--bg-light);
+        }
+
+        .cases-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .case-card {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem 2rem;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .case-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .case-num {
+            background-color: rgba(197, 168, 128, 0.15);
+            color: #9A7B56;
+            font-family: var(--font-headings);
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: 4px;
+        }
+
+        .case-header h4 {
+            font-size: 1.2rem;
+        }
+
+        .case-scenario {
+            font-size: 0.925rem;
+            color: var(--text-color);
+            margin-bottom: 1.5rem;
+            line-height: 1.5;
+        }
+
+        .case-solution {
+            background-color: var(--bg-light);
+            border-left: 3px solid var(--secondary-color);
+            padding: 1.25rem;
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            margin-top: auto;
+        }
+
+        .case-solution h5 {
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .case-solution p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.45;
+            margin-bottom: 0;
+        }
+
+        /* 9. PREGUNTAS FRECUENTES (FAQ) */
+        .section-faq {
+            background-color: var(--bg-white);
+        }
+
+        .faq-accordion {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .faq-item:first-child {
+            border-top: 1px solid var(--border-color);
+        }
+
+        .faq-trigger {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.75rem 1rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+            text-align: left;
+            font-family: var(--font-headings);
+            font-weight: 600;
+            font-size: 1.15rem;
+            color: var(--primary-color);
+            transition: color var(--transition-fast);
+        }
+
+        .faq-trigger:hover {
+            color: var(--secondary-color);
+        }
+
+        .faq-chevron {
+            color: var(--text-muted);
+            transition: transform var(--transition-normal);
+        }
+
+        .faq-item.active .faq-chevron {
+            transform: rotate(180deg);
+            color: var(--secondary-color);
+        }
+
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height var(--transition-normal) ease-out;
+            padding: 0 1rem;
+        }
+
+        .faq-content p {
+            font-size: 0.975rem;
+            color: var(--text-muted);
+            padding-bottom: 1.75rem;
+            margin-bottom: 0;
+            line-height: 1.6;
+        }
+
+        .faq-content ul {
+            padding-bottom: 1.75rem;
+            margin-left: 1.25rem;
+            list-style-type: disc;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        .faq-content ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* 10. CONTACTO / CIERRE */
+        .section-contact {
+            background-color: var(--primary-color);
+            color: var(--bg-white);
+        }
+
+        .contact-box {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .contact-text-column h2 {
+            color: var(--bg-white);
+            font-size: 2.25rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-text-column p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1.05rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-indicators {
+            margin-top: 3rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .indicator-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-family: var(--font-headings);
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--accent-color);
+        }
+
+        .indicator-item svg {
+            color: var(--accent-color);
+        }
+
+        /* Formulario */
+        .contact-form-column {
+            background-color: var(--bg-white);
+            border-radius: var(--radius-lg);
+            padding: 3rem;
+            color: var(--text-color);
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .form-group-row {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .form-group label {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-transform: uppercase;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            color: var(--text-color);
+            transition: all var(--transition-fast);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+        }
+
+        .form-checkbox {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+        }
+
+        .form-checkbox input {
+            margin-top: 0.25rem;
+        }
+
+        .form-checkbox label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            line-height: 1.4;
+        }
+
+        .form-success-alert {
+            text-align: center;
+            padding: 3rem 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.25rem;
+        }
+
+        .form-success-alert svg {
+            color: #10B981;
+        }
+
+        .form-success-alert h4 {
+            font-size: 1.5rem;
+        }
+
+        .form-success-alert p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            max-width: 320px;
+            margin: 0 auto;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        /* PIE DE PÁGINA */
+        .main-footer {
+            background-color: #050E1B;
+            color: rgba(255,255,255,0.6);
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding: 4rem 1.5rem;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .footer-brand p {
+            margin-top: 0.75rem;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.5);
+        }
+
+        .footer-brand .copyright {
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.3);
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+            text-align: right;
+        }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* RESPONSIVE DESIGN (BREAKPOINTS) */
+        @media (max-width: 1024px) {
+            .hero-trust-grid,
+            .products-grid,
+            .b2b-grid,
+            .cases-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .b2b-benefits-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .rentas-detail-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section {
+                padding: 4rem 1.5rem;
+            }
+            
+            .hero-section {
+                padding-top: 8rem;
+                padding-bottom: 4rem;
+            }
+            
+            .hero-section h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-actions {
+                flex-direction: column;
+            }
+            
+            .about-grid,
+            .contact-box {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            
+            .about-stats-area {
+                order: 2;
+            }
+            
+            .didactic-pillars {
+                grid-template-columns: 1fr;
+            }
+            
+            .didactic-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .tax-comparison {
+                grid-template-columns: 1fr;
+            }
+            
+            .visual-highlight-box {
+                grid-template-columns: 1fr;
+                padding: 2rem;
+            }
+            
+            .b2b-benefits-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            
+            .footer-container {
+                flex-direction: column;
+                gap: 2.5rem;
+                text-align: center;
+                align-items: center;
+            }
+            
+            .footer-links {
+                text-align: center;
+                align-items: center;
+            }
+            
+            /* MENÚ NAVEGACIÓN MÓVIL */
+            .mobile-nav-toggle {
+                display: block;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: 4.8rem;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 4.8rem);
+                background-color: var(--primary-color);
+                flex-direction: column;
+                padding: 3rem 1.5rem;
+                gap: 2rem;
+                transition: left var(--transition-normal);
+                border-top: 1px solid rgba(255,255,255,0.05);
+            }
+            
+            .nav-menu.open {
+                left: 0;
+            }
+            
+            .nav-menu .nav-link {
+                font-size: 1.15rem;
+            }
+            
+            .nav-btn {
+                width: 100%;
+                text-align: center;
+                padding: 0.8rem;
+                font-size: 1.1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-trust-grid,
+            .products-grid,
+            .b2b-grid,
+            .cases-grid,
+            .didactic-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-group-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-form-column {
+                padding: 2rem 1.5rem;
+            }
+            
+            .filter-wrapper {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .filter-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+            
+            .filter-btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- CABECERA Y NAVEGACIÓN -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo-area">
+                <span class="logo-prefix">ESPAÑA</span>
+                <span class="logo-suffix">S.A.</span>
+                <span class="logo-tagline">Compañía Nacional de Seguros (1928)</span>
+            </a>
+            
+            <button class="mobile-nav-toggle" aria-label="Abrir menú" aria-expanded="false" id="menuToggle">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="18" x2="20" y2="18"></line></svg>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio" class="nav-link active">Inicio</a>
+                <a href="#nosotros" class="nav-link">Quiénes Somos</a>
+                <a href="#como-entender" class="nav-link">Guía Didáctica</a>
+                <a href="#particulares" class="nav-link">Particulares</a>
+                <a href="#empresas" class="nav-link">Empresas</a>
+                <a href="#fiscalidad" class="nav-link">Fiscalidad</a>
+                <a href="#comparador" class="nav-link">Comparador</a>
+                <a href="#casos" class="nav-link">Casos</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contacto" class="nav-btn">Consultar</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. HERO / PORTADA -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-background"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge-history">Especialistas en previsión y ahorro desde 1928</div>
+                <h1>Aseguramos tu futuro, garantizamos tu tranquilidad</h1>
+                <p class="hero-subtitle">
+                    Explora de forma clara y sencilla toda la oferta de seguros de vida, ahorro garantizado, jubilación y soluciones corporativas de ESPAÑA S.A. Sin tecnicismos vacíos, con la solvencia de siempre.
+                </p>
+                <div class="hero-actions">
+                    <a href="#particulares" class="btn btn-primary">
+                        <span>Soluciones para Particulares</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                    <a href="#empresas" class="btn btn-secondary">
+                        <span>Soluciones para Empresas</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Bloque de Confianza -->
+            <div class="hero-trust-grid">
+                <div class="trust-card">
+                    <div class="trust-icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <h3>Especialización en Vida</h3>
+                    <p>Más de 95 años de trayectoria exclusiva dedicados a proteger la vida y el futuro de las familias.</p>
+                </div>
+                <div class="trust-card">
+                    <div class="trust-icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <h3>Ahorro Garantizado</h3>
+                    <p>Propuestas orientadas a la máxima seguridad. Tu capital principal y su rentabilidad, asegurados por ley.</p>
+                </div>
+                <div class="trust-card">
+                    <div class="trust-icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <h3>Planificación Familiar</h3>
+                    <p>Soluciones personalizadas que crean una sólida red de seguridad para los que más quieres.</p>
+                </div>
+                <div class="trust-card">
+                    <div class="trust-icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    </div>
+                    <h3>Jubilación Segura</h3>
+                    <p>Planificamos tu jubilación sin sobresaltos ni dependencia directa de las oscilaciones de los mercados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. QUIÉNES SOMOS -->
+    <section id="nosotros" class="section section-about">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-text-area">
+                    <div class="section-pretitle">Trayectoria y Solidez</div>
+                    <h2>Una promesa de futuro cumplida desde 1928</h2>
+                    <p>
+                        En <strong>ESPAÑA S.A., Compañía Nacional de Seguros</strong>, entendemos que hablar de seguros es, por encima de todo, hablar de tranquilidad a largo plazo. Desde nuestra fundación en 1928, nos hemos mantenido fieles a una única misión: <strong>la previsión familiar y la seguridad financiera</strong>.
+                    </p>
+                    <p>
+                        A diferencia de otras entidades, centramos toda nuestra actividad exclusivamente en los ramos de <strong>vida, ahorro y pensiones</strong>. Esta especialización casi centenaria nos permite ofrecer soluciones con un nivel de solidez excepcional, orientadas a perfiles conservadores que priorizan la certeza del cobro y la preservación del patrimonio frente a la volatilidad.
+                    </p>
+                    <p>
+                        Nuestra filosofía de gestión se basa en la solvencia, la transparencia, la cercanía con el mediador y el cliente, y el capital garantizado. No buscamos la venta agresiva, sino la construcción de una relación duradera fundamentada en una promesa de pago inquebrantable.
+                    </p>
+                </div>
+                <div class="about-stats-area">
+                    <div class="stat-card">
+                        <span class="stat-number">1928</span>
+                        <span class="stat-label">Año de fundación en España</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">95+</span>
+                        <span class="stat-label">Años protegiendo a las familias</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Enfoque en Vida y Ahorro Garantizado</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">A++</span>
+                        <span class="stat-label">Compromiso con la máxima solvencia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. CÓMO ENTENDER LOS PRODUCTOS -->
+    <section id="como-entender" class="section section-didactic">
+        <div class="section-container">
+            <div class="section-header-centered">
+                <div class="section-pretitle">Guía Didáctica</div>
+                <h2>Cómo entender nuestra gama de productos</h2>
+                <p class="section-desc">
+                    Queremos que entiendas exactamente qué contratas. Por eso, dividimos nuestras soluciones en dos grandes pilares y ordenamos los productos según sus objetivos específicos.
+                </p>
+            </div>
+
+            <!-- Divisiones Principales -->
+            <div class="didactic-pillars">
+                <div class="pillar-box">
+                    <div class="pillar-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                    </div>
+                    <h3>Productos para Particulares</h3>
+                    <p>Soluciones orientadas al bienestar del hogar, la creación de huchas de ahorro, la planificación del retiro y la protección de los seres queridos.</p>
+                </div>
+                <div class="pillar-box">
+                    <div class="pillar-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                    </div>
+                    <h3>Productos para Empresas</h3>
+                    <p>Soluciones colectivas de previsión social, optimización fiscal corporativa y beneficios para proteger y fidelizar a las plantillas y autónomos con empleados.</p>
+                </div>
+            </div>
+
+            <!-- Tipos de Productos Particulares -->
+            <div class="didactic-categories-title">
+                <h3>Clasificación por tipo de necesidad (Particulares)</h3>
+            </div>
+            <div class="didactic-grid">
+                <div class="category-card">
+                    <div class="cat-header">
+                        <span class="cat-badge badge-red">Riesgo</span>
+                        <h4>Protección ante Imprevistos</h4>
+                    </div>
+                    <p>Su meta es el respaldo financiero ante el fallecimiento o invalidez del asegurado. Protegen deudas, hipotecas e ingresos futuros del hogar.</p>
+                </div>
+                <div class="category-card">
+                    <div class="cat-header">
+                        <span class="cat-badge badge-green">Ahorro</span>
+                        <h4>Creación de Capital o Renta</h4>
+                    </div>
+                    <p>Su meta es acumular dinero a un ritmo cómodo y constante, garantizando siempre el capital inicial y una rentabilidad fija prefijada.</p>
+                </div>
+                <div class="category-card">
+                    <div class="cat-header">
+                        <span class="cat-badge badge-blue">Mixtos</span>
+                        <h4>Combinación Total</h4>
+                    </div>
+                    <p>Unifican en una sola póliza el ahorro acumulado a largo plazo con un capital de protección en caso de fallecimiento en la etapa activa.</p>
+                </div>
+                <div class="category-card">
+                    <div class="cat-header">
+                        <span class="cat-badge badge-gold">Vencimiento</span>
+                        <h4>Metas con Fecha Fija</h4>
+                    </div>
+                    <p>Están diseñados para entregar el capital acumulado en un año exacto predeterminado (por ejemplo, para estudios, reformas o proyectos concretos).</p>
+                </div>
+                <div class="category-card">
+                    <div class="cat-header">
+                        <span class="cat-badge badge-purple">Jubilación</span>
+                        <h4>Retiro Flexible</h4>
+                    </div>
+                    <p>Ahorro de largo recorrido donde la fecha final de cobro se deja abierta y flexible para coincidir con la jubilación real del cliente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PRODUCTOS PARA PARTICULARES -->
+    <section id="particulares" class="section section-products">
+        <div class="section-container">
+            <div class="section-header-centered">
+                <div class="section-pretitle">Nuestra Oferta</div>
+                <h2>Seguros de Vida y Ahorro para Particulares</h2>
+                <p class="section-desc">
+                    Te presentamos las 8 soluciones individuales de ESPAÑA S.A. diseñadas bajo una premisa firme: capital y rentabilidad garantizados para tu absoluta tranquilidad.
+                </p>
+            </div>
+
+            <div class="products-grid">
+
+                <!-- A. Seguro Temporal C -->
+                <div class="product-card">
+                    <div class="prod-badge-container">
+                        <span class="prod-type-badge badge-red">Riesgo Puro</span>
+                    </div>
+                    <h3 class="prod-title">Seguro Temporal C</h3>
+                    <p class="prod-intro">Seguro de vida-riesgo enfocado en la máxima protección familiar en caso de fallecimiento.</p>
+                    
+                    <div class="prod-detail-group">
+                        <div class="detail-label">¿Para quién?</div>
+                        <div class="detail-val">Familias con hijos dependientes, titulares de préstamos o hipotecas, y familias que quieren proteger sus ingresos habituales.</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Objetivo Principal</div>
+                        <div class="detail-val">Proporcionar un capital predefinido e inmediato a los beneficiarios para amortizar deudas o sostener la economía del hogar ante la falta del asegurado.</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Ventajas Clave</div>
+                        <ul class="detail-list">
+                            <li>Flexibilidad para elegir el capital asegurado según tus necesidades.</li>
+                            <li>Coste muy asequible para capitales elevados.</li>
+                            <li>Garantiza la cancelación de la hipoteca para no dejar cargas.</li>
+                        </ul>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Fiscalidad General</div>
+                        <div class="detail-val">El capital percibido tributa en el Impuesto sobre Sucesiones y Donaciones (ISD), beneficiándose de importantes reducciones según la Comunidad Autónoma y grado de parentesco.</div>
+                    </div>
+                    <div class="prod-footer">
+                        <span class="recommendation-badge">Ideal para: Protección de Hipoteca e Ingresos</span>
+                    </div>
+                </div>
+
+                <!-- B. Seguro Dotal -->
+                <div class="product-card">
+                    <div class="prod-badge-container">
+                        <span class="prod-type-badge badge-green">Ahorro</span>
+                        <span class="prod-type-badge badge-gold">Vencimiento Fijo</span>
+                    </div>
+                    <h3 class="prod-title">Seguro Dotal</h3>
+                    <p class="prod-intro">Seguro finalista diseñado para garantizar la obtención de un capital en una fecha exacta predefinida.</p>
+                    
+                    <div class="prod-detail-group">
+                        <div class="detail-label">¿Para quién?</div>
+                        <div class="detail-val">Padres o tutores que quieren constituir una hucha para la universidad de sus hijos, o ahorradores con una meta a fecha fija.</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Objetivo Principal</div>
+                        <div class="detail-val">Acumular un ahorro garantizado que se entregará en un año concreto previamente fijado en la póliza.</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Ventajas Clave</div>
+                        <ul class="detail-list">
+                            <li>Vencimiento cerrado que fomenta la disciplina de ahorro.</li>
+                            <li>Seguridad de que el capital final estará disponible en el momento exacto.</li>
+                            <li>Aportaciones periódicas adaptables a tu presupuesto.</li>
+                        </ul>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Fiscalidad General</div>
+                        <div class="detail-val">Los rendimientos generados en el momento del cobro tributan como rendimiento del capital mobiliario en el IRPF, sujeto a retención a cuenta.</div>
+                    </div>
+                    <div class="prod-footer">
+                        <span class="recommendation-badge">Ideal para: Planificar Estudios y Proyectos</span>
+                    </div>
+                </div>
+
+                <!-- C. Seguro Mixto -->
+                <div class="product-card">
+                    <div class="prod-badge-container">
+                        <span class="prod-type-badge badge-blue">Mixto (Riesgo + Ahorro)</span>
+                    </div>
+                    <h3 class="prod-title">Seguro Mixto</h3>
+                    <p class="prod-intro">La solución más integral: combina la creación de una hucha de ahorro con un seguro de vida activo.</p>
+                    
+                    <div class="prod-detail-group">
+                        <div class="detail-label">¿Para quién?</div>
+                        <div class="detail-val">Personas que quieren ahorrar de forma garantizada para su jubilación y, al mismo tiempo, proteger a su familia frente a imprevistos.</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Objetivo Principal</div>
+                        <div class="detail-val">Disponer de un capital garantizado si se llega al vencimiento de la póliza y, si ocurre un fallecimiento antes, entregar la indemnización a los beneficiarios.</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Ventajas Clave</div>
+                        <ul class="detail-list">
+                            <li>Doble protección bajo una única póliza simplificada.</li>
+                            <li>Garantiza que la familia percibirá el capital pase lo que pase.</li>
+                            <li>Rentabilidad garantizada y consolidada año tras año.</li>
+                        </ul>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Fiscalidad General</div>
+                        <div class="detail-val">En vida, el ahorro tributa en el IRPF como rendimiento de capital mobiliario al rescate. Si se cobra por fallecimiento, tributa en el ISD.</div>
+                    </div>
+                    <div class="prod-footer">
+                        <span class="recommendation-badge">Ideal para: Ahorro con Doble Cobertura Activa</span>
+                    </div>
+                </div>
+
+                <!-- D. Vida Entera / Vida Entera Jubilación -->
+                <div class="product-card">
+                    <div class="prod-badge-container">
+                        <span class="prod-type-badge badge-blue">Vida Entera</span>
+                        <span class="prod-type-badge badge-purple">Flexible</span>
+                    </div>
+                    <h3 class="prod-title">Vida Entera / Jubilación</h3>
+                    <p class="prod-intro">Protección por fallecimiento permanente y vitalicia combinada con la constitución de un fondo de ahorro a largo plazo.</p>
+                    
+                    <div class="prod-detail-group">
+                        <div class="detail-label">¿Para quién?</div>
+                        <div class="detail-val">Personas que buscan cobertura por fallecimiento sin fecha de vencimiento límite y valoran la flexibilidad previsional.</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Objetivo Principal</div>
+                        <div class="detail-val">Garantizar una indemnización vitalicia a los herederos o beneficiarios y disponer de un valor de rescate acumulado.</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Ventajas Clave</div>
+                        <ul class="detail-list">
+                            <li>El seguro no caduca nunca (no se cancela por cumplir cierta edad).</li>
+                            <li>Flexibilidad para rescatar parcial o totalmente el ahorro si cambia la necesidad.</li>
+                            <li>Excelente herramienta de planificación de la herencia y costes de sucesión.</li>
+                        </ul>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Fiscalidad General</div>
+                        <div class="detail-val">La indemnización final por fallecimiento tributa en el ISD. Si el tomador opta por rescatar el capital en vida, el rendimiento acumulado tributa en el IRPF.</div>
+                    </div>
+                    <div class="prod-footer">
+                        <span class="recommendation-badge">Ideal para: Sucesiones y Previsión de por Vida</span>
+                    </div>
+                </div>
+
+                <!-- E. Rentas Aseguradas -->
+                <div class="product-card">
+                    <div class="prod-badge-container">
+                        <span class="prod-type-badge badge-green">Ahorro</span>
+                        <span class="prod-type-badge badge-purple">Rentas</span>
+                    </div>
+                    <h3 class="prod-title">Rentas Aseguradas</h3>
+                    <p class="prod-intro">Transforma un capital único aportado en una mensualidad periódica garantizada de por vida o temporal.</p>
+                    
+                    <div class="prod-detail-group">
+                        <div class="detail-label">¿Para quién?</div>
+                        <div class="detail-val">Ahorradores sénior o jubilados que quieren una paga mensual complementaria sin arriesgar su dinero.</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Objetivo Principal</div>
+                        <div class="detail-val">Asegurar unos ingresos recurrentes garantizados y estables para complementar la pensión pública.</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Ventajas Clave</div>
+                        <ul class="detail-list">
+                            <li>Seguridad de cobrar la mensualidad con independencia de lo que duren los ahorros.</li>
+                            <li>Protección absoluta frente al riesgo de longevidad.</li>
+                            <li>Excelente trato fiscal, especialmente en las rentas vitalicias.</li>
+                        </ul>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Fiscalidad General</div>
+                        <div class="detail-val">Los ingresos percibidos se declaran como rendimientos del capital mobiliario, con importantes exenciones fiscales (reducciones de hasta el 92% según la edad).</div>
+                    </div>
+                    <div class="prod-footer">
+                        <span class="recommendation-badge">Ideal para: Complementar Pensión con Seguridad</span>
+                    </div>
+                </div>
+
+                <!-- F. PPA (Plan de Previsión Asegurado) -->
+                <div class="product-card">
+                    <div class="prod-badge-container">
+                        <span class="prod-type-badge badge-purple">Jubilación</span>
+                        <span class="prod-type-badge badge-gold">Fiscalidad Pensiones</span>
+                    </div>
+                    <h3 class="prod-title">PPA</h3>
+                    <p class="prod-intro">El Plan de Previsión Asegurado une la fiscalidad de un plan de pensiones con la garantía de rentabilidad de los seguros.</p>
+                    
+                    <div class="prod-detail-group">
+                        <div class="detail-label">¿Para quién?</div>
+                        <div class="detail-val">Contribuyentes conservadores que quieren desgravarse aportaciones anualmente sin asumir pérdidas de capital.</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Objetivo Principal</div>
+                        <div class="detail-val">Acumular ahorro finalista para la jubilación garantizando el capital aportado más un tipo de interés mínimo.</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Ventajas Clave</div>
+                        <ul class="detail-list">
+                            <li>Desgravación directa en IRPF: reduce tu base imponible general.</li>
+                            <li>Garantía de capital por ley: imposible perder dinero por caídas de bolsa.</li>
+                            <li>Traspasable desde otros planes de pensiones o PPA sin coste fiscal.</li>
+                        </ul>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Fiscalidad General</div>
+                        <div class="detail-val">Las aportaciones desgravan anualmente según los límites legales (máximo 1.500 € anuales). Al rescate, toda la prestación tributa como rendimientos del trabajo en el IRPF.</div>
+                    </div>
+                    <div class="prod-footer">
+                        <span class="recommendation-badge">Ideal para: Ahorro Fiscalmente Deducible y Seguro</span>
+                    </div>
+                </div>
+
+                <!-- G. PIAS -->
+                <div class="product-card">
+                    <div class="prod-badge-container">
+                        <span class="prod-type-badge badge-green">Ahorro</span>
+                        <span class="prod-type-badge badge-purple">Sistemático</span>
+                    </div>
+                    <h3 class="prod-title">PIAS</h3>
+                    <p class="prod-intro">Seguro para acumular ahorro periódicamente y cobrarlo con ventajas tributarias excepcionales.</p>
+                    
+                    <div class="prod-detail-group">
+                        <div class="detail-label">¿Para quién?</div>
+                        <div class="detail-val">Cualquier persona que busque una hucha flexible a largo plazo con la mirada puesta en crear una renta mensual futura.</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Objetivo Principal</div>
+                        <div class="detail-val">Constituir un capital mediante aportaciones periódicas para luego transformarlo en una renta vitalicia exenta de tributar por los rendimientos acumulados.</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Ventajas Clave</div>
+                        <ul class="detail-list">
+                            <li>Flexibilidad: puedes rescatar el dinero en forma de capital si lo necesitas.</li>
+                            <li>Si se rescata en renta vitalicia a los 5 años, las ganancias generadas están 100% exentas.</li>
+                            <li>Límites de aportación independientes a los planes de pensiones (hasta 8.000 €/año).</li>
+                        </ul>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Fiscalidad General</div>
+                        <div class="detail-val">Los rendimientos generados quedan totalmente exentos si se cobra en forma de renta vitalicia bajo los límites legales. La renta resultante tributa con altas deducciones fiscales.</div>
+                    </div>
+                    <div class="prod-footer">
+                        <span class="recommendation-badge">Ideal para: Crear Renta Futura Flexible y Sin Impuestos</span>
+                    </div>
+                </div>
+
+                <!-- H. SIALP -->
+                <div class="product-card">
+                    <div class="prod-badge-container">
+                        <span class="prod-type-badge badge-green">Ahorro</span>
+                        <span class="prod-type-badge badge-gold">Exención 5 Años</span>
+                    </div>
+                    <h3 class="prod-title">SIALP</h3>
+                    <p class="prod-intro">La conocida como "Hucha 5": un seguro de ahorro a medio plazo con rentabilidad exenta de impuestos.</p>
+                    
+                    <div class="prod-detail-group">
+                        <div class="detail-label">¿Para quién?</div>
+                        <div class="detail-val">Ahorradores que buscan una alternativa segura a plazos fijos o cuentas de ahorro y desean evitar el pago de impuestos.</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Objetivo Principal</div>
+                        <div class="detail-val">Acumular un ahorro a 5 años vista con un máximo de 5.000 € de aportación al año, garantizando al menos el 85% del capital aportado (ESPAÑA S.A. garantiza el 100%).</div>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Ventajas Clave</div>
+                        <ul class="detail-list">
+                            <li>Exención fiscal total del rendimiento obtenido si se mantiene al menos 5 años.</li>
+                            <li>Máxima seguridad en el capital aportado.</li>
+                            <li>Sencillo y sin la vinculación obligatoria de los planes de pensiones.</li>
+                        </ul>
+                    </div>
+                    <div class="prod-detail-group">
+                        <div class="detail-label">Fiscalidad General</div>
+                        <div class="detail-val">Los rendimientos generados están 100% exentos de tributar como rendimiento del capital mobiliario en el IRPF, siempre que se cumpla la permanencia de 5 años y el límite de 5.000 €/año.</div>
+                    </div>
+                    <div class="prod-footer">
+                        <span class="recommendation-badge">Ideal para: Ahorro Libre de Impuestos a 5 Años</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bloque Visual de Mensajes Clave -->
+            <div class="visual-highlight-box">
+                <div class="highlight-item">
+                    <div class="highlight-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    </div>
+                    <div>
+                        <h4>Seguridad del Ahorro Garantizado</h4>
+                        <p>A diferencia de los productos vinculados a fondos de inversión (Unit Linked), todos nuestros seguros de ahorro consolidan tu capital de forma garantizada e irrevocable por contrato.</p>
+                    </div>
+                </div>
+                <div class="highlight-item">
+                    <div class="highlight-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 0-7.38 16.75A2 2 0 0 1 4 20v1a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-1a2 2 0 0 1-.62-1.25A10 10 0 0 0 12 2z"></path></svg>
+                    </div>
+                    <div>
+                        <h4>Enfoque en Perfiles Conservadores</h4>
+                        <p>Diseñamos herramientas financieras predecibles. Sabemos que tu prioridad no es especular, sino conservar el patrimonio familiar y planificar la jubilación con total certidumbre.</p>
+                    </div>
+                </div>
+                <div class="highlight-item">
+                    <div class="highlight-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <div>
+                        <h4>Proteger, Ahorrar o Combinar</h4>
+                        <p>Tanto si buscas cubrir un riesgo puro, como si quieres acumular capital para tu jubilación o unificar ambos objetivos bajo una única cuota, tenemos un producto adecuado para ti.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PRODUCTOS PARA EMPRESAS Y AUTÓNOMOS -->
+    <section id="empresas" class="section section-b2b">
+        <div class="section-container">
+            <div class="section-header-centered">
+                <div class="section-pretitle">Soluciones B2B</div>
+                <h2>Seguros Colectivos y Previsión para Empresas y Autónomos</h2>
+                <p class="section-desc">
+                    Diseñamos soluciones que ayudan a las empresas y a los autónomos con empleados a estructurar sus compromisos de jubilación, optimizar la fiscalidad corporativa y proteger el activo más valioso: su equipo.
+                </p>
+            </div>
+
+            <div class="b2b-grid">
+
+                <!-- A. PPSE -->
+                <div class="b2b-card">
+                    <div class="b2b-card-header">
+                        <div class="b2b-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                        </div>
+                        <h3>PPSE (Plan de Previsión Social Empresarial)</h3>
+                    </div>
+                    <p class="b2b-intro">El equivalente corporativo a los planes de pensiones individuales, estructurado como un seguro colectivo con rentabilidad garantizada.</p>
+                    <div class="b2b-details">
+                        <p><strong>Finalidad:</strong> Articular la jubilación de los empleados de forma colectiva con aportaciones de la empresa o del propio trabajador.</p>
+                        <p><strong>Ventaja para la Empresa:</strong> Las aportaciones son deducibles en el Impuesto sobre Sociedades y pueden estar exentas de cotización a la Seguridad Social bajo límites legales.</p>
+                        <p><strong>Tratamiento para el Empleado:</strong> No tributa por las aportaciones de la empresa en su IRPF (se difiere al cobro). Permite reducir la base imponible general del IRPF según la normativa vigente.</p>
+                    </div>
+                </div>
+
+                <!-- B. Seguros Colectivos de Riesgo -->
+                <div class="b2b-card">
+                    <div class="b2b-card-header">
+                        <div class="b2b-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <h3>Seguros Colectivos de Riesgo</h3>
+                    </div>
+                    <p class="b2b-intro">Seguro colectivo de vida para cubrir las contingencias de fallecimiento e invalidez de toda o parte de la plantilla.</p>
+                    <div class="b2b-details">
+                        <p><strong>Finalidad:</strong> Cumplir con los seguros obligatorios exigidos por el Convenio Colectivo del sector o bien ofrecerlo como beneficio social de mejora salarial.</p>
+                        <p><strong>Ventaja para la Empresa:</strong> Gasto 100% deducible en el Impuesto sobre Sociedades corporativo.</p>
+                        <p><strong>Tratamiento para el Empleado:</strong> Supone una retribución en especie en su nómina (generalmente muy económica por economía de escala del colectivo) y ofrece una protección fundamental para su hogar.</p>
+                    </div>
+                </div>
+
+                <!-- C. Seguro Colectivo de Dependencia -->
+                <div class="b2b-card">
+                    <div class="b2b-card-header">
+                        <div class="b2b-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg>
+                        </div>
+                        <h3>Seguro Colectivo de Dependencia</h3>
+                    </div>
+                    <p class="b2b-intro">Protección colectiva para los casos en que el trabajador sea declarado en situación de Dependencia Severa o Gran Dependencia.</p>
+                    <div class="b2b-details">
+                        <p><strong>Finalidad:</strong> Proporcionar un capital o renta mensual al empleado para cubrir los costes de cuidados a largo plazo y asistencia ante una pérdida de autonomía física o mental.</p>
+                        <p><strong>Ventaja para la Empresa:</strong> Las aportaciones de la empresa al seguro son deducibles en el Impuesto sobre Sociedades.</p>
+                        <p><strong>Tratamiento para el Empleado:</strong> Se imputan como rendimiento del trabajo, pero el trabajador puede reducirlas en la base imponible del IRPF con los mismos límites aplicables a los planes de pensiones.</p>
+                    </div>
+                </div>
+
+                <!-- D. Sistema de Retribución Flexible -->
+                <div class="b2b-card">
+                    <div class="b2b-card-header">
+                        <div class="b2b-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        </div>
+                        <h3>Retribución Flexible</h3>
+                    </div>
+                    <p class="b2b-intro">Permite al empleado diseñar su paquete salarial, destinando parte de su retribución bruta a la contratación de seguros de previsión.</p>
+                    <div class="b2b-details">
+                        <p><strong>Finalidad:</strong> Optimizar la retribución neta percibida por el empleado a través de ventajas fiscales aplicables a determinados seguros sin incrementar los costes de la empresa.</p>
+                        <p><strong>Ventaja para la Empresa:</strong> Actúa como una potente herramienta de fidelización y atracción de talento profesional a coste cero para la organización.</p>
+                        <p><strong>Tratamiento para el Empleado:</strong> Exenciones en el IRPF que permiten reducir el tipo de retención mensual, traduciéndose en una nómina neta disponible más elevada al final del mes.</p>
+                    </div>
+                </div>
+
+                <!-- E. Soluciones Internacionales -->
+                <div class="b2b-card">
+                    <div class="b2b-card-header">
+                        <div class="b2b-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        </div>
+                        <h3>Soluciones Internacionales</h3>
+                    </div>
+                    <p class="b2b-intro">Coberturas de previsión social y seguros colectivos orientados a plantillas con movilidad geográfica o trabajadores desplazados.</p>
+                    <div class="b2b-details">
+                        <p><strong>Finalidad:</strong> Garantizar que los trabajadores desplazados al extranjero o en entornos multinacionales cuenten con la misma protección que en su país de origen.</p>
+                        <p><strong>Ventaja para la Empresa:</strong> Homogeneización del plan de beneficios, centralización de la administración y cumplimiento estricto de las normativas de movilidad de personal.</p>
+                        <p><strong>Tratamiento para el Empleado:</strong> Seguridad total y asistencia médica y previsional en cualquier país del mundo bajo el amparo de ESPAÑA S.A.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bloque de Beneficios Corporativos -->
+            <div class="b2b-benefits-block">
+                <h3>¿Por qué implementar beneficios de previsión social en tu empresa?</h3>
+                <div class="b2b-benefits-grid">
+                    <div class="benefit-box">
+                        <h5>Atracción y Retención de Talento</h5>
+                        <p>Los empleados valoran cada vez más la seguridad y la retribución diferida garantizada al elegir un empleo estable.</p>
+                    </div>
+                    <div class="benefit-box">
+                        <h5>Mejora de la Retribución Emocional</h5>
+                        <p>Facilitar el ahorro para la jubilación o seguros de dependencia reduce el estrés financiero de la plantilla y aumenta el compromiso.</p>
+                    </div>
+                    <div class="benefit-box">
+                        <h5>Eficiencia Salarial y Optimización Fiscal</h5>
+                        <p>Determinados seguros permiten aumentar el sueldo neto del trabajador mediante exenciones fiscales sin elevar el coste de seguridad social de la empresa.</p>
+                    </div>
+                    <div class="benefit-box">
+                        <h5>Deducibilidad de Gastos</h5>
+                        <p>Las primas aportadas a favor de los trabajadores son generalmente deducibles al 100% en el Impuesto sobre Sociedades, según la normativa vigente.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FISCALIDAD EXPLICADA FÁCIL -->
+    <section id="fiscalidad" class="section section-tax">
+        <div class="section-container">
+            <div class="section-header-centered">
+                <div class="section-pretitle">Conceptos Clave</div>
+                <h2>La Fiscalidad de los Seguros de Vida y Ahorro</h2>
+                <p class="section-desc">
+                    La fiscalidad española de los seguros de ahorro ofrece ventajas significativas si se entienden bien sus reglas. Te explicamos los conceptos básicos de forma sencilla y transparente.
+                </p>
+            </div>
+
+            <div class="tax-grid">
+                <!-- A. Renta General vs Ahorro -->
+                <div class="tax-block">
+                    <h3>¿Renta General o Renta del Ahorro?</h3>
+                    <p>El Impuesto sobre la Renta de las Personas Físicas (IRPF) divide tus ingresos en dos grandes "cestas" o bases imponibles:</p>
+                    
+                    <div class="tax-comparison">
+                        <div class="tax-basket basket-general">
+                            <h4>Base Imponible General</h4>
+                            <p>Tributa en escala progresiva (tipos que van aproximadamente del 18,50% al 54,00% en la Comunidad Valenciana como marco de referencia).</p>
+                            <ul>
+                                <li>Nóminas y rendimientos de trabajo.</li>
+                                <li>Rendimientos del alquiler (inmuebles).</li>
+                                <li>Actividades económicas y profesionales.</li>
+                            </ul>
+                            <div class="tax-note">El seguro de tipo <strong>PPA</strong> y las contribuciones a planes colectivos de jubilación (<strong>PPSE</strong>) reducen esta base directamente.</div>
+                        </div>
+                        <div class="tax-basket basket-savings">
+                            <h4>Base Imponible del Ahorro</h4>
+                            <p>Tributa a tipos impositivos fijos por tramos estatales de ahorro, independientemente de tu nivel de nómina general.</p>
+                            <ul>
+                                <li>Intereses de cuentas corrientes y depósitos.</li>
+                                <li>Dividendos por acciones.</li>
+                                <li>Rendimientos de seguros de ahorro.</li>
+                                <li>Ganancias patrimoniales (venta de inmuebles o fondos).</li>
+                            </ul>
+                            <div class="tax-note">Los seguros de ahorro (PIAS, SIALP, Dotal, Mixto) tributan aquí <strong>únicamente en el momento de cobro o rescate</strong>.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- B. Tramos del Ahorro -->
+                <div class="tax-block">
+                    <h3>Tramos de Tributación del Ahorro (Nivel Estatal)</h3>
+                    <p>Cuando cobras un seguro de ahorro en forma de capital o renta, las plusvalías (la ganancia real) tributan según esta escala de tramos acumulativos:</p>
+                    
+                    <div class="tax-table-container">
+                        <table class="tax-table">
+                            <thead>
+                                <tr>
+                                    <th>Tramo de Ganancia Neta (Base Imponible)</th>
+                                    <th>Tipo de Gravamen Aplicable</th>
+                                    <th>Representación Visual</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Hasta 6.000 €</td>
+                                    <td class="tax-percent">19%</td>
+                                    <td><div class="progress-bar"><div class="progress-fill" style="width: 19%"></div></div></td>
+                                </tr>
+                                <tr>
+                                    <td>De 6.000 € a 50.000 €</td>
+                                    <td class="tax-percent">21%</td>
+                                    <td><div class="progress-bar"><div class="progress-fill" style="width: 40%"></div></div></td>
+                                </tr>
+                                <tr>
+                                    <td>De 50.000 € a 200.000 €</td>
+                                    <td class="tax-percent">23%</td>
+                                    <td><div class="progress-bar"><div class="progress-fill" style="width: 60%"></div></div></td>
+                                </tr>
+                                <tr>
+                                    <td>De 200.000 € a 300.000 €</td>
+                                    <td class="tax-percent">27%</td>
+                                    <td><div class="progress-bar"><div class="progress-fill" style="width: 80%"></div></div></td>
+                                </tr>
+                                <tr>
+                                    <td>Más de 300.000 €</td>
+                                    <td class="tax-percent">30%</td>
+                                    <td><div class="progress-bar"><div class="progress-fill" style="width: 100%"></div></div></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- D. Tabla Orientativa por Producto -->
+            <div class="tax-table-wrapper">
+                <h3>Tabla Divulgativa de Fiscalidad por Producto</h3>
+                <div class="responsive-table">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Producto</th>
+                                <th>Finalidad del Seguro</th>
+                                <th>Tratamiento Fiscal General</th>
+                                <th>Punto Clave para el Cliente</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Temporal C</strong></td>
+                                <td>Protección por fallecimiento.</td>
+                                <td>Tributa por el Impuesto sobre Sucesiones y Donaciones (ISD).</td>
+                                <td>El capital no se integra en la base general del IRPF del beneficiario. Hay reducciones según el parentesco.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Dotal</strong></td>
+                                <td>Ahorro finalista con fecha fija.</td>
+                                <td>Rendimiento del capital mobiliario en IRPF al vencimiento.</td>
+                                <td>Solo se tributa por la ganancia real (Capital cobrado menos Primas aportadas) en el tramo del ahorro.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Mixto</strong></td>
+                                <td>Doble: jubilación y fallecimiento.</td>
+                                <td>En vida: IRPF (Ahorro). Por fallecimiento: ISD.</td>
+                                <td>Combina dos marcos fiscales diferentes según cuál sea el hecho causante del cobro de la póliza.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Vida Entera</strong></td>
+                                <td>Previsión vitalicia y ahorro.</td>
+                                <td>Fallecimiento: ISD. Rescate en vida: IRPF (Ahorro).</td>
+                                <td>Permite diferir el impuesto en vida indefinidamente. Excelente para sucesiones.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Rentas Aseguradas</strong></td>
+                                <td>Cobro periódico de capital.</td>
+                                <td>Rendimiento de capital mobiliario en IRPF con altas reducciones.</td>
+                                <td>Parte sustancial de la renta cobrada queda exenta de tributar en función de la edad del tomador o plazo.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>PPA</strong></td>
+                                <td>Jubilación garantizada.</td>
+                                <td>Desgravación directa de aportaciones en la base general del IRPF.</td>
+                                <td>Al cobrarlo, tributa íntegramente como rendimiento de trabajo. Límite máximo de aportación anual de 1.500 €.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>PIAS</strong></td>
+                                <td>Ahorro para renta vitalicia.</td>
+                                <td>Exención total de plusvalías si se cobra en renta vitalicia a los 5 años.</td>
+                                <td>Si se rescata en forma de capital de una sola vez, pierde la exención especial y tributa en la base del ahorro.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>SIALP</strong></td>
+                                <td>Ahorro libre a 5 años.</td>
+                                <td>Exención total de los rendimientos del capital mobiliario.</td>
+                                <td>Aportación máxima de 5.000 € anuales. Si se rescata antes de 5 años, pierde la exención y tributa al 19%-30%.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>PPSE</strong></td>
+                                <td>Jubilación colectiva.</td>
+                                <td>Misma fiscalidad de los planes de pensiones empresariales.</td>
+                                <td>Las aportaciones de la empresa reducen la factura del Impuesto sobre Sociedades y difieren el IRPF del trabajador.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Colectivo Dependencia</strong></td>
+                                <td>Seguridad por dependencia.</td>
+                                <td>Deducible en Sociedades (empresa) y reducción en IRPF (trabajador).</td>
+                                <td>Las aportaciones de la empresa imputan como rendimiento del trabajo en nómina del empleado con derecho a reducción en IRPF.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- E. Rentas Aseguradas: Detalle Visual -->
+            <div class="rentas-detail-grid">
+                <div class="rentas-card">
+                    <div class="rentas-card-header">
+                        <h4>Rentas Vitalicias</h4>
+                        <p>Si optas por cobrar tu capital acumulado como renta de por vida, el porcentaje de esa renta que queda <strong>exento de pagar IRPF</strong> se fija por tu edad al empezar a cobrar:</p>
+                    </div>
+                    <div class="rentas-table-container">
+                        <table class="rentas-table">
+                            <thead>
+                                <tr>
+                                    <th>Edad al iniciar cobro</th>
+                                    <th>Porcentaje EXENTO de IRPF</th>
+                                    <th>Porcentaje sujeto a IRPF</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Menos de 40 años</td>
+                                    <td class="exempt-highlight">60%</td>
+                                    <td>40%</td>
+                                </tr>
+                                <tr>
+                                    <td>De 40 a 49 años</td>
+                                    <td class="exempt-highlight">65%</td>
+                                    <td>35%</td>
+                                </tr>
+                                <tr>
+                                    <td>De 50 a 59 años</td>
+                                    <td class="exempt-highlight">72%</td>
+                                    <td>28%</td>
+                                </tr>
+                                <tr>
+                                    <td>De 60 a 65 años</td>
+                                    <td class="exempt-highlight">76%</td>
+                                    <td>24%</td>
+                                </tr>
+                                <tr>
+                                    <td>De 66 a 69 años</td>
+                                    <td class="exempt-highlight">80%</td>
+                                    <td>20%</td>
+                                </tr>
+                                <tr>
+                                    <td>Más de 69 años</td>
+                                    <td class="exempt-highlight">92%</td>
+                                    <td>8%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="rentas-note">Ejemplo: Si una persona de 70 años cobra una renta vitalicia de 1.000 €/mes, solo tributará en su IRPF el 8% (80 €/mes). Es decir, el 92% (920 €) está exento.</div>
+                </div>
+
+                <div class="rentas-card">
+                    <div class="rentas-card-header">
+                        <h4>Rentas Temporales</h4>
+                        <p>Si optas por recibir tu capital en pagos mensuales durante un periodo cerrado de años, el porcentaje <strong>exento de IRPF</strong> se calcula por la duración del cobro:</p>
+                    </div>
+                    <div class="rentas-table-container">
+                        <table class="rentas-table">
+                            <thead>
+                                <tr>
+                                    <th>Duración de la Renta</th>
+                                    <th>Porcentaje EXENTO de IRPF</th>
+                                    <th>Porcentaje sujeto a IRPF</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Hasta 5 años</td>
+                                    <td class="exempt-highlight">88%</td>
+                                    <td>12%</td>
+                                </tr>
+                                <tr>
+                                    <td>Entre 5 y 10 años</td>
+                                    <td class="exempt-highlight">84%</td>
+                                    <td>16%</td>
+                                </tr>
+                                <tr>
+                                    <td>Entre 10 y 15 años</td>
+                                    <td class="exempt-highlight">80%</td>
+                                    <td>20%</td>
+                                </tr>
+                                <tr>
+                                    <td>Más de 15 años</td>
+                                    <td class="exempt-highlight">75%</td>
+                                    <td>25%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advertencia Legal Obligatoria -->
+            <div class="alert-banner warning-banner">
+                <div class="banner-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                </div>
+                <div class="banner-text">
+                    <strong>Advertencia Legal Importante:</strong> La fiscalidad descrita en esta sección depende estrictamente de las circunstancias personales del tomador/beneficiario, del producto concreto contratado, de la forma de cobro efectiva elegida y de la normativa tributaria vigente en cada territorio y momento. Este portal tiene carácter exclusivamente divulgativo e informativo y no sustituye en ningún caso el asesoramiento personalizado fiscal o legal aplicable a cada caso.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. COMPARADOR VISUAL -->
+    <section id="comparador" class="section section-comparator">
+        <div class="section-container">
+            <div class="section-header-centered">
+                <div class="section-pretitle">Herramienta de Consulta</div>
+                <h2>Comparador de Seguros de Vida y Ahorro</h2>
+                <p class="section-desc">
+                    Utiliza esta tabla para contrastar los productos y entender de forma directa qué coberturas, plazos y perfiles son los recomendados para cada caso.
+                </p>
+            </div>
+
+            <div class="filter-wrapper">
+                <span class="filter-label">Ver categoría:</span>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="todos">Todos los productos</button>
+                    <button class="filter-btn" data-category="ahorro">Ahorro / Renta</button>
+                    <button class="filter-btn" data-category="riesgo">Riesgo / Protección</button>
+                    <button class="filter-btn" data-category="jubilacion">Jubilación</button>
+                </div>
+            </div>
+
+            <div class="responsive-table">
+                <table class="comparison-table main-comp-table" id="comparisonTable">
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Protección Fallecimiento</th>
+                            <th>Ahorro / Capital</th>
+                            <th>Enfoque Jubilación</th>
+                            <th>Ventaja Fiscal Específica</th>
+                            <th>Vencimiento</th>
+                            <th>Perfil Recomendado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="comp-row" data-type="riesgo">
+                            <td class="comp-prod-name"><strong>Temporal C</strong></td>
+                            <td class="check-yes">Sí (Capital Completo)</td>
+                            <td class="check-no">No</td>
+                            <td class="check-no">No</td>
+                            <td>Tributación en ISD con reducciones de parentesco.</td>
+                            <td>Fijo (Renovable anualmente)</td>
+                            <td>Familias que quieren cubrir la hipoteca o pérdidas de ingresos.</td>
+                        </tr>
+                        <tr class="comp-row" data-type="ahorro">
+                            <td class="comp-prod-name"><strong>Dotal</strong></td>
+                            <td class="check-no">No (solo devolución de primas)</td>
+                            <td class="check-yes">Sí (Garantizado)</td>
+                            <td class="check-no">Bajo</td>
+                            <td>Tributación en Base del Ahorro solo por la plusvalía real.</td>
+                            <td>Fijo cerrado por contrato</td>
+                            <td>Padres planificando los estudios de sus hijos a medio plazo.</td>
+                        </tr>
+                        <tr class="comp-row" data-type="ahorro riesgo">
+                            <td class="comp-prod-name"><strong>Mixto</strong></td>
+                            <td class="check-yes">Sí (Capital Completo)</td>
+                            <td class="check-yes">Sí (Garantizado)</td>
+                            <td class="check-yes">Medio-Alto</td>
+                            <td>Diferimiento fiscal del ahorro acumulado hasta el rescate.</td>
+                            <td>Fijo cerrado por contrato</td>
+                            <td>Ahorradores que quieren dejar protegida a su familia en activo.</td>
+                        </tr>
+                        <tr class="comp-row" data-type="ahorro riesgo">
+                            <td class="comp-prod-name"><strong>Vida Entera</strong></td>
+                            <td class="check-yes">Sí (Vitalicio)</td>
+                            <td class="check-yes">Sí (Valor de rescate)</td>
+                            <td class="check-yes">Medio-Alto</td>
+                            <td>Idóneo para herencias y transmisión del patrimonio familiar.</td>
+                            <td>Flexible / Vitalicio (Sin vencimiento)</td>
+                            <td>Planificadores sucesorios que buscan cobertura sin caducidad.</td>
+                        </tr>
+                        <tr class="comp-row" data-type="ahorro">
+                            <td class="comp-prod-name"><strong>Rentas Aseguradas</strong></td>
+                            <td class="check-no">Parcial (según modalidad de cobro)</td>
+                            <td class="check-yes">Sí (Ingreso Garantizado)</td>
+                            <td class="check-yes">Alto (Complemento)</td>
+                            <td>Reducciones en IRPF de hasta el 92% según edad al inicio.</td>
+                            <td>Flexible (Temporal o Vitalicio)</td>
+                            <td>Personas jubiladas que buscan una renta fija sin vaivenes.</td>
+                        </tr>
+                        <tr class="comp-row" data-type="jubilacion">
+                            <td class="comp-prod-name"><strong>PPA</strong></td>
+                            <td class="check-no">No (solo devolución del saldo)</td>
+                            <td class="check-yes">Sí (Saldo Garantizado)</td>
+                            <td class="check-yes">Muy Alto</td>
+                            <td>Desgravación directa de aportaciones en el IRPF anual.</td>
+                            <td>Vinculado a la jubilación legal</td>
+                            <td>Contribuyentes con rentas altas que buscan desgravar con seguridad.</td>
+                        </tr>
+                        <tr class="comp-row" data-type="ahorro jubilacion">
+                            <td class="comp-prod-name"><strong>PIAS</strong></td>
+                            <td class="check-no">No (solo devolución de primas)</td>
+                            <td class="check-yes">Sí (Garantizado)</td>
+                            <td class="check-yes">Muy Alto</td>
+                            <td>Exención del rendimiento si se constituye renta vitalicia a 5 años.</td>
+                            <td>Flexible (Largo Plazo)</td>
+                            <td>Ahorradores sistemáticos de cualquier edad buscando renta futura.</td>
+                        </tr>
+                        <tr class="comp-row" data-type="ahorro">
+                            <td class="comp-prod-name"><strong>SIALP</strong></td>
+                            <td class="check-no">No (solo devolución de primas)</td>
+                            <td class="check-yes">Sí (Garantizado)</td>
+                            <td class="check-no">Bajo-Medio</td>
+                            <td>Exención total de plusvalías tras 5 años de inversión.</td>
+                            <td>Mínimo 5 años de permanencia</td>
+                            <td>Pequeños ahorradores buscando rentabilidad sin impuestos a 5 años.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. CASOS PRÁCTICOS -->
+    <section id="casos" class="section section-cases">
+        <div class="section-container">
+            <div class="section-header-centered">
+                <div class="section-pretitle">Ejemplos Reales</div>
+                <h2>Casos Prácticos de Clientes</h2>
+                <p class="section-desc">
+                    Revisa estos 6 escenarios cotidianos para comprender cómo encajan nuestros productos de vida y ahorro en las necesidades de personas reales.
+                </p>
+            </div>
+
+            <div class="cases-grid">
+                
+                <!-- Caso 1 -->
+                <div class="case-card">
+                    <div class="case-header">
+                        <span class="case-num">Caso 1</span>
+                        <h4>Protección Básica Familiar</h4>
+                    </div>
+                    <p class="case-scenario">
+                        <strong>Perfil:</strong> Carlos (38 años) y Laura (36 años) acaban de contratar una hipoteca de 150.000 € a 25 años y tienen dos hijos en edad escolar.
+                    </p>
+                    <div class="case-solution">
+                        <h5>Producto Recomendado: <strong>Seguro Temporal C</strong></h5>
+                        <p>Contratan un seguro de vida-riesgo por valor de 150.000 €. Si alguno de los dos fallece, el capital se entrega a los beneficiarios para amortizar la deuda de la hipoteca, garantizando que el resto de la familia conserve el hogar sin cargas financieras.</p>
+                    </div>
+                </div>
+
+                <!-- Caso 2 -->
+                <div class="case-card">
+                    <div class="case-header">
+                        <span class="case-num">Caso 2</span>
+                        <h4>Hucha de Estudios para Hijos</h4>
+                    </div>
+                    <p class="case-scenario">
+                        <strong>Perfil:</strong> María quiere garantizar que su hija Sofía, que hoy tiene 8 años, disponga de 20.000 € dentro de 10 años para pagar su carrera universitaria y gastos de estudios.
+                    </p>
+                    <div class="case-solution">
+                        <h5>Producto Recomendado: <strong>Seguro Dotal</strong></h5>
+                        <p>María realiza aportaciones mensuales garantizadas a su Seguro Dotal con vencimiento a 10 años. Llegada la fecha, el capital de 20.000 € se entrega de forma 100% garantizada e invariable para financiar la educación superior de Sofía.</p>
+                    </div>
+                </div>
+
+                <!-- Caso 3 -->
+                <div class="case-card">
+                    <div class="case-header">
+                        <span class="case-num">Caso 3</span>
+                        <h4>Ahorro con Protección Activa</h4>
+                    </div>
+                    <p class="case-scenario">
+                        <strong>Perfil:</strong> Jorge (45 años) quiere ahorrar de forma sistemática para su jubilación, pero teme que si le ocurre algo antes, sus hijos queden desprotegidos.
+                    </p>
+                    <div class="case-solution">
+                        <h5>Producto Recomendado: <strong>Seguro Mixto</strong></h5>
+                        <p>Jorge unifica ambos objetivos. Si llega a los 65 años en activo, recibe el capital acumulado más los rendimientos. Pero si fallece a los 55 años, sus beneficiarios reciben de inmediato el capital de vida contratado en la póliza.</p>
+                    </div>
+                </div>
+
+                <!-- Caso 4 -->
+                <div class="case-card">
+                    <div class="case-header">
+                        <span class="case-num">Caso 4</span>
+                        <h4>Jubilación con Ventaja Fiscal</h4>
+                    </div>
+                    <p class="case-scenario">
+                        <strong>Perfil:</strong> Fernando (50 años) es un profesional con ingresos elevados (su base general tributa al 42%). Busca una herramienta predecible para su retiro que le ayude a pagar menos impuestos hoy.
+                    </p>
+                    <div class="case-solution">
+                        <h5>Producto Recomendado: <strong>PPA (Plan de Previsión Asegurado)</strong></h5>
+                        <p>Fernando aporta 1.500 € anuales a su PPA. Esa cantidad se resta directamente de su declaración de la renta de ese año, ahorrándose un 42% del valor de su bolsillo. Los ahorros crecen de forma totalmente garantizada frente a pérdidas.</p>
+                    </div>
+                </div>
+
+                <!-- Caso 5 -->
+                <div class="case-card">
+                    <div class="case-header">
+                        <span class="case-num">Caso 5</span>
+                        <h4>Ahorro Flexible a Largo Plazo</h4>
+                    </div>
+                    <p class="case-scenario">
+                        <strong>Perfil:</strong> Ana (32 años) quiere empezar a ahorrar poco a poco (50 € al mes) y busca un sistema flexible de cara a su futuro, que no le ate a una fecha fija y que minimice sus impuestos a largo plazo.
+                    </p>
+                    <div class="case-solution">
+                        <h5>Producto Recomendado: <strong>PIAS</strong></h5>
+                        <p>Ana acumula su ahorro en un PIAS. Puede variar o pausar su cuota cuando quiera. Al jubilarse, convierte ese saldo en una renta mensual vitalicia; así, todo lo acumulado en intereses queda 100% exento de tributar en el IRPF.</p>
+                    </div>
+                </div>
+
+                <!-- Caso 6 -->
+                <div class="case-card">
+                    <div class="case-header">
+                        <span class="case-num">Caso 6</span>
+                        <h4>Fidelización de Plantilla en Pyme</h4>
+                    </div>
+                    <p class="case-scenario">
+                        <strong>Perfil:</strong> La pyme "Sistemas Industriales" quiere ofrecer a sus 10 empleados un plan de beneficios sociales que mejore la retención del talento sin disparar su coste general.
+                    </p>
+                    <div class="case-solution">
+                        <h5>Producto Recomendado: <strong>PPSE o Colectivo de Dependencia</strong></h5>
+                        <p>La empresa implementa un PPSE colectivo y un Seguro de Dependencia. Las primas aportadas son deducibles al 100% en su Impuesto sobre Sociedades. Los empleados perciben una retribución emocional de alto nivel con ventajas de jubilación y asistencia médica.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. PREGUNTAS FRECUENTES -->
+    <section id="faq" class="section section-faq">
+        <div class="section-container">
+            <div class="section-header-centered">
+                <div class="section-pretitle">Dudas Comunes</div>
+                <h2>Preguntas Frecuentes</h2>
+                <p class="section-desc">
+                    Resolvemos las preguntas más habituales sobre nuestra gama de seguros de vida, ahorro y jubilación de manera directa.
+                </p>
+            </div>
+
+            <div class="faq-accordion">
+                <!-- Pregunta 1 -->
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span>¿Qué diferencia hay entre un seguro de riesgo y uno de ahorro?</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p>La diferencia principal radica en el destino del dinero y el objetivo. El <strong>seguro de riesgo</strong> (como el Temporal C) cubre exclusivamente el fallecimiento del asegurado y entrega un capital a los beneficiarios; si al finalizar el contrato el asegurado sigue con vida, no hay retorno de primas. El <strong>seguro de ahorro</strong> (como el Dotal o el SIALP) está concebido para acumular capital y rentabilidad para el propio asegurado a lo largo del tiempo, garantizando siempre la devolución de los fondos acumulados al vencimiento.</p>
+                    </div>
+                </div>
+
+                <!-- Pregunta 2 -->
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span>¿Qué producto sirve mejor para planificar la jubilación?</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p>Depende de tu perfil fiscal y flexibilidad. Si buscas desgravarte impuestos anualmente de forma similar a los planes de pensiones clásicos, la opción ideal es un <strong>PPA</strong>. Si prefieres flexibilidad para rescatar el dinero en caso de necesidad y buscas no pagar impuestos por las ganancias acumuladas al jubilarte, un <strong>PIAS</strong> es más adecuado. Si ya tienes un capital acumulado y quieres cobrarlo de forma mensual segura con baja tributación, las <strong>Rentas Aseguradas</strong> son ideales.</p>
+                    </div>
+                </div>
+
+                <!-- Pregunta 3 -->
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span>¿Qué diferencia hay entre PPA, PIAS y SIALP?</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p>Son tres productos con diferentes ventajas fiscales y plazos:</p>
+                        <ul>
+                            <li><strong>PPA:</strong> Pensado para jubilación. Permite deducir las aportaciones del IRPF cada año, pero está sujeto a los límites e indisponibilidad de los planes de pensiones (solo se rescata al jubilarse o por causas excepcionales).</li>
+                            <li><strong>PIAS:</strong> Pensado para constituir una renta vitalicia futura. Las aportaciones no desgravan hoy, pero las ganancias están 100% exentas de impuestos si se cobra en renta vitalicia pasados al menos 5 años. Se puede rescatar como capital en cualquier momento (perdiendo la exención).</li>
+                            <li><strong>SIALP:</strong> Seguro a medio plazo (mínimo 5 años). Permite aportar hasta 5.000 € al año. Los intereses obtenidos están 100% exentos de tributar si no se retira el dinero antes de los 5 años. Se rescata siempre en forma de capital único.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Pregunta 4 -->
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span>¿Todos los productos tienen ventajas fiscales?</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p>La gran mayoría de los seguros de ahorro sí ofrecen ventajas, pero bajo condiciones legales concretas. Por ejemplo, el SIALP requiere un mantenimiento mínimo de 5 años y un límite de aportación anual; el PIAS exige cobrarlo en forma de renta vitalicia; el PPA tiene límites de aportación y tributa al rescatarlo. Los seguros tradicionales (como el Dotal) no gozan de exenciones especiales, pero sí difieren el pago del impuesto: no pagas nada en tu IRPF anual hasta el momento exacto en que vences o rescatas el seguro.</p>
+                    </div>
+                </div>
+
+                <!-- Pregunta 5 -->
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span>¿Tributa igual cobrar el seguro en forma de capital que de renta?</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p>No, tributa de forma muy diferente. Cobrar en forma de **capital** significa percibir todo el dinero acumulado de una sola vez; en este caso, tributas por la ganancia completa obtenida en la base del ahorro del IRPF (entre el 19% y el 30%). Cobrar en forma de **renta** consiste en recibir un pago mensual periódico; esta modalidad cuenta con importantes reducciones fiscales que disminuyen la base sobre la que pagas impuestos, llegando a dejar exento hasta el 92% del ingreso mensual en el caso de rentas vitalicias constituidas a partir de los 70 años.</p>
+                    </div>
+                </div>
+
+                <!-- Pregunta 6 -->
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span>¿Qué soluciones existen para empresas?</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p>Para empresas y autónomos, disponemos de seguros colectivos de riesgo (vida y accidentes para cumplir con los convenios o como beneficio social), Planes de Previsión Social Empresarial (PPSE) para instrumentalizar la jubilación colectiva con ventajas fiscales corporativas, y Seguros Colectivos de Dependencia. También implantamos sistemas de retribución flexible que permiten optimizar el salario neto de la plantilla de manera eficiente.</p>
+                    </div>
+                </div>
+
+                <!-- Pregunta 7 -->
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span>¿Qué producto puede interesar a un autónomo con empleados?</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p>A un autónomo con empleados le interesan especialmente los **Seguros Colectivos de Riesgo** exigidos por los convenios aplicables a su actividad comercial para evitar sanciones y cubrir la responsabilidad civil patronal. Asimismo, el autónomo puede contratar un **PPSE** o mejorar su propio paquete previsional prestando cobertura de jubilación colectiva deducible en su contabilidad. Para su propia persona, un PPA o un PIAS son excelentes herramientas para garantizar su propia jubilación con absoluta independencia de su base de cotización de autónomo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. CONTACTO / CIERRE -->
+    <section id="contacto" class="section section-contact">
+        <div class="section-container">
+            <div class="contact-box">
+                <div class="contact-text-column">
+                    <div class="section-pretitle">Contacto Directo</div>
+                    <h2>Te ayudamos a encontrar la solución adecuada</h2>
+                    <p>
+                        Entender qué seguro encaja mejor con tus necesidades personales, familiares o empresariales requiere un análisis de tu situación. 
+                    </p>
+                    <p>
+                        Déjanos tus datos de contacto y un mediador especializado de <strong>ESPAÑA S.A.</strong> se pondrá en contacto contigo para realizar una asesoría informativa, transparente y totalmente gratuita, sin ningún tipo de compromiso comercial.
+                    </p>
+                    <div class="contact-indicators">
+                        <div class="indicator-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <span>Atención Telefónica: 900 128 192</span>
+                        </div>
+                        <div class="indicator-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            <span>info@espanasa-seguros.es</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-column">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="fullName">Nombre y Apellidos *</label>
+                            <input type="text" id="fullName" name="fullName" required placeholder="Ej: Juan Pérez García">
+                        </div>
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="email">Correo Electrónico *</label>
+                                <input type="email" id="email" name="email" required placeholder="Ej: juan.perez@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Teléfono de contacto *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="Ej: 600 123 456">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="profileType">Soy un perfil de tipo:</label>
+                            <select id="profileType" name="profileType">
+                                <option value="particular">Particular (Ahorro, jubilación o protección familiar)</option>
+                                <option value="empresa">Empresa / Autónomo con empleados</option>
+                                <option value="mediador">Mediador de seguros interesado</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">¿En qué producto o necesidad estás interesado?</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Ej: Me gustaría recibir información sobre el PIAS y la exención en renta vitalicia."></textarea>
+                        </div>
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="privacyPolicy" name="privacyPolicy" required>
+                            <label for="privacyPolicy">Acepto la política de protección de datos y el tratamiento de mis datos personales para fines informativos y comerciales.</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Enviar solicitud de información</button>
+                    </form>
+                    <div id="formSuccess" class="form-success-alert hidden">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                        <h4>¡Solicitud enviada con éxito!</h4>
+                        <p>Tu solicitud ha sido registrada correctamente. Un asesor comercial de ESPAÑA S.A. te contactará en breve.</p>
+                        <button class="btn btn-secondary btn-sm" id="resetFormBtn">Enviar otro mensaje</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-prefix">ESPAÑA</span> <span class="logo-suffix">S.A.</span>
+                <p>Compañía Nacional de Seguros de Vida y Pensiones. Fundada en 1928.</p>
+                <p class="copyright">&copy; 2026 ESPAÑA S.A. Todos los derechos reservados. Portal Comercial Informativo.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#inicio">Volver arriba</a>
+                <a href="#nosotros">Sobre la Compañía</a>
+                <a href="#particulares">Particulares</a>
+                <a href="#empresas">Empresas</a>
+                <a href="#fiscalidad">Fiscalidad</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVIDAD (JAVASCRIPT) -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            
+            // --- 1. MENÚ MÓVIL ---
+            const menuToggle = document.getElementById("menuToggle");
+            const navMenu = document.getElementById("navMenu");
+            const navLinks = document.querySelectorAll(".nav-menu a");
+
+            if (menuToggle && navMenu) {
+                menuToggle.addEventListener("click", () => {
+                    const isOpen = navMenu.classList.contains("open");
+                    navMenu.classList.toggle("open");
+                    menuToggle.setAttribute("aria-expanded", !isOpen);
+                    
+                    if (!isOpen) {
+                        menuToggle.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>`;
+                    } else {
+                        menuToggle.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="18" x2="20" y2="18"></line></svg>`;
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.addEventListener("click", () => {
+                        navMenu.classList.remove("open");
+                        menuToggle.setAttribute("aria-expanded", "false");
+                        menuToggle.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="18" x2="20" y2="18"></line></svg>`;
+                    });
+                });
+            }
+
+            // --- 2. RESALTADO DE NAVEGACIÓN EN SCROLL (SCROLLSPY) ---
+            const sections = document.querySelectorAll("section[id]");
+            const navMenuLinks = document.querySelectorAll(".nav-menu .nav-link");
+            
+            const scrollActive = () => {
+                const scrollY = window.pageYOffset;
+
+                sections.forEach(current => {
+                    const sectionHeight = current.offsetHeight;
+                    const sectionTop = current.offsetTop - 120;
+                    const sectionId = current.getAttribute("id");
+                    const activeNavLink = document.querySelector(`.nav-menu a[href*=${sectionId}]`);
+
+                    if (activeNavLink) {
+                        if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                            navMenuLinks.forEach(link => link.classList.remove("active"));
+                            activeNavLink.classList.add("active");
+                        }
+                    }
+                });
+            };
+            window.addEventListener("scroll", scrollActive);
+
+            // --- 3. ACORDEÓN DE PREGUNTAS FRECUENTES (FAQ) ---
+            const faqItems = document.querySelectorAll(".faq-item");
+
+            faqItems.forEach(item => {
+                const trigger = item.querySelector(".faq-trigger");
+                const content = item.querySelector(".faq-content");
+
+                if (trigger && content) {
+                    trigger.addEventListener("click", () => {
+                        const isActive = item.classList.contains("active");
+                        
+                        faqItems.forEach(i => {
+                            i.classList.remove("active");
+                            i.querySelector(".faq-content").style.maxHeight = null;
+                        });
+
+                        if (!isActive) {
+                            item.classList.add("active");
+                            content.style.maxHeight = content.scrollHeight + "px";
+                        }
+                    });
+                }
+            });
+
+            // --- 4. FILTRADO INTERACTIVO DEL COMPARADOR ---
+            const filterButtons = document.querySelectorAll(".filter-btn");
+            const comparisonRows = document.querySelectorAll(".comp-row");
+
+            filterButtons.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    filterButtons.forEach(b => b.classList.remove("active"));
+                    btn.classList.add("active");
+
+                    const category = btn.getAttribute("data-category");
+
+                    comparisonRows.forEach(row => {
+                        const rowTypes = row.getAttribute("data-type").split(" ");
+                        
+                        if (category === "todos" || rowTypes.includes(category)) {
+                            row.style.display = "table-row";
+                        } else {
+                            row.style.display = "none";
+                        }
+                    });
+                });
+            });
+
+            // --- 5. ENVIAR FORMULARIO DE CONTACTO (SIMULACIÓN) ---
+            const contactForm = document.getElementById("contactForm");
+            const formSuccess = document.getElementById("formSuccess");
+            const resetFormBtn = document.getElementById("resetFormBtn");
+
+            if (contactForm && formSuccess && resetFormBtn) {
+                contactForm.addEventListener("submit", (e) => {
+                    e.preventDefault();
+
+                    const privacyPolicy = document.getElementById("privacyPolicy");
+                    if (!privacyPolicy.checked) {
+                        alert("Debes aceptar la política de protección de datos.");
+                        return;
+                    }
+
+                    const submitBtn = contactForm.querySelector('button[type="submit"]');
+                    const originalText = submitBtn.textContent;
+                    submitBtn.disabled = true;
+                    submitBtn.textContent = "Procesando solicitud...";
+
+                    setTimeout(() => {
+                        contactForm.classList.add("hidden");
+                        formSuccess.classList.remove("hidden");
+                        contactForm.reset();
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = originalText;
+                        
+                        document.getElementById("contacto").scrollIntoView({ behavior: "smooth" });
+                    }, 1000);
+                });
+
+                resetFormBtn.addEventListener("click", () => {
+                    formSuccess.classList.add("hidden");
+                    contactForm.classList.remove("hidden");
+                });
+            }
+        });
+    </script>
+</body>
+</html>
